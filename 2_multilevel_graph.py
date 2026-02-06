@@ -28,5 +28,5 @@ graph.add_edge("operation", END)
 app = graph.compile()
 
 
-response = app.invoke({"name":"tejas", "nums":[1,2,3,4,5]})
+response = app.invoke({"name":"John", "nums":[1,2,3,4,5]})
 print(response)
